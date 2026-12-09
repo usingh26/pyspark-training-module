@@ -1,0 +1,6 @@
+.venv/
+venv/
+.sparkStaging/
+metastore_db/
+spark-warehouse/
+derby.log/
